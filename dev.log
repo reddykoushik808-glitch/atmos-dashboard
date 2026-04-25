@@ -1,0 +1,17 @@
+
+> atmos-dashboard@1.0.0 dev
+> next dev
+
+Error: spawn EPERM
+    at ChildProcess.spawn (node:internal/child_process:421:11)
+    at spawn (node:child_process:796:9)
+    at fork (node:child_process:174:10)
+    at C:\Users\reddy\OneDrive\Desktop\weatherrry\node_modules\next\dist\cli\next-dev.js:234:45
+    at new Promise (<anonymous>)
+    at startServer (C:\Users\reddy\OneDrive\Desktop\weatherrry\node_modules\next\dist\cli\next-dev.js:210:16)
+    at runDevServer (C:\Users\reddy\OneDrive\Desktop\weatherrry\node_modules\next\dist\cli\next-dev.js:305:23)
+    at Module.nextDev (C:\Users\reddy\OneDrive\Desktop\weatherrry\node_modules\next\dist\cli\next-dev.js:313:11) {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'spawn'
+}
